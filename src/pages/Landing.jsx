@@ -19,7 +19,7 @@ export default function Landing() {
           <RadarSweep />
         </div>
         <h1 className="mt-6 text-4xl font-black leading-none tracking-tight sm:text-5xl">
-          YouNeeK Pro <span className="ynk-neon">Radar</span>
+          YouNeeK™ Pro <span className="ynk-neon">Radar™</span>
         </h1>
         <p className="mt-4 text-base text-white/85">{MINIMAL_TAGLINE}</p>
 

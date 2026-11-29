@@ -8,7 +8,7 @@ import '@/lib/platform' // applies platform-* class to <body>
 // Keep the tab title and dark theme if a cached HTML shell is stale.
 document.documentElement.classList.add("dark")
 document.body.classList.add("dark")
-document.title = "YouNeeK Pro Radar"
+document.title = "YouNeeK™ Pro Radar™"
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <AppErrorBoundary>

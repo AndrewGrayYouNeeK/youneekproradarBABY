@@ -96,3 +96,17 @@ test("every youneekproradar.com page footer carries the trademark and copyright 
     assert.match(source, /<footer[\s\S]*<CopyrightLine[\s\S]*<\/footer>/, page);
   }
 });
+
+test("product names carry the trademark mark where they are prominent", () => {
+  const read = (path) => readFileSync(new URL(`../../../${path}`, import.meta.url), "utf8");
+  const html = read("index.html");
+  assert.match(html, /<title>YouNeeK™ Pro Radar™<\/title>/);
+  assert.match(html, /og:title" content="YouNeeK™ Pro Radar™"/);
+  assert.match(read("src/main.jsx"), /document\.title = "YouNeeK™ Pro Radar™"/);
+  assert.equal(JSON.parse(read("public/manifest.json")).name, "YouNeeK™ Pro Radar™");
+  assert.match(read("src/pages/Landing.jsx"), /YouNeeK™ Pro <span className="ynk-neon">Radar™<\/span>/);
+  assert.match(read("src/pages/LandingSupport.jsx"), /Support · YouNeeK™ Pro Radar™/);
+  assert.match(read("src/pages/LandingLocked.jsx"), /This is in the YouNeeK™ Pro Radar™ app/);
+  for (const page of ["src/pages/LandingPrivacy.jsx", "src/pages/LandingSupport.jsx"]) assert.match(read(page), /YOUNEEK™/);
+  assert.match(read("README.md"), /^# YouNeeK™ Pro Radar™/);
+});

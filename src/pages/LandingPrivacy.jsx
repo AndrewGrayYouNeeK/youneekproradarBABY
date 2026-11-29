@@ -7,7 +7,7 @@ export default function LandingPrivacy() {
     <div className="min-h-[100dvh] bg-black text-white">
       <header className="border-b border-white/10 px-4 py-4 md:px-8">
         <Link to="/" className="ynk-neon text-[11px] font-bold tracking-[0.32em]">
-          YOUNEEK
+          YOUNEEK™
         </Link>
       </header>
       <main className="mx-auto max-w-2xl px-4 py-10 md:px-8">
