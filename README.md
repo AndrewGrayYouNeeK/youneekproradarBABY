@@ -1,10 +1,10 @@
-# YouNeeK Pro Radar
+# YouNeeK™ Pro Radar™
 
 A military-style NEXRAD radar and severe weather tracker — built for real storm chasers and weather enthusiasts.
 
 ## About
 
-YouNeeK Pro Radar is a professional-grade weather radar application featuring live NEXRAD base reflectivity mosaics, NWS severe weather alert overlays, NOAA weather radio streaming, and an emergency shelter alert system. Designed to look like a tactical PPI scope with a dark, phosphor-green aesthetic.
+YouNeeK™ Pro Radar™ is a professional-grade weather radar application featuring live NEXRAD base reflectivity mosaics, NWS severe weather alert overlays, NOAA weather radio streaming, and an emergency shelter alert system. Designed to look like a tactical PPI scope with a dark, phosphor-green aesthetic.
 
 ## Features
 
