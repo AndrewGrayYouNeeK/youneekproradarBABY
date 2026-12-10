@@ -19,7 +19,7 @@ export default function LandingLocked() {
       <p className="font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-[#00ff9c]">Premium in the app</p>
       <h1 className="mt-3 text-3xl font-black">This is in the YouNeeK™ Pro Radar™ app</h1>
       <p className="mt-3 max-w-sm text-sm text-white/75">
-        The website is a free preview with live radar and tornado and severe warnings. Everything else comes with the $6.99 app.
+        The website is a free preview with live radar and tornado and severe warnings. Everything else comes with the $9.99 app.
       </p>
       <div className="mt-6 flex w-full max-w-sm flex-col gap-3">
         <a

@@ -28,15 +28,15 @@ import {
   supportHref,
 } from "./launch.js";
 
-test("store link stays empty, support email is published, and the one-time price is $6.99", () => {
+test("store link stays empty, support email is published, and the one-time price is $9.99", () => {
   assert.equal(APP_DOWNLOAD_URL, "");
   assert.equal(APP_DOWNLOAD_LABEL, "Join TestFlight");
   assert.equal(appDownloadIsLive(), false);
   assert.equal(appDownloadHref(), "#waitlist");
   assert.equal(appDownloadHref("not a url"), "#waitlist");
   assert.equal(appDownloadIsLive("https://testflight.apple.com/join/example"), true);
-  assert.equal(ONE_TIME_PRICE, "$6.99");
-  assert.equal(oneTimePriceLabel(), "$6.99");
+  assert.equal(ONE_TIME_PRICE, "$9.99");
+  assert.equal(oneTimePriceLabel(), "$9.99");
   assert.equal(oneTimePriceLabel("4.99"), "$4.99");
   assert.equal(oneTimePriceLabel("$4.99"), "$4.99");
   assert.equal(SUPPORT_CONTACT, "andrewgray@youneek.xyz");
