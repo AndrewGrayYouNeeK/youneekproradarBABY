@@ -14,7 +14,7 @@ export const APP_DOWNLOAD_URL = "";
 export const APP_DOWNLOAD_LABEL = "Join TestFlight";
 
 /** Andrew's one-time App Store price. The pricing section shows this amount. */
-export const ONE_TIME_PRICE = "$6.99";
+export const ONE_TIME_PRICE = "$9.99";
 
 /** Public support email. The /support page and privacy page link to this with mailto. */
 export const SUPPORT_CONTACT = "andrewgray@youneek.xyz";
@@ -41,7 +41,7 @@ export const MINIMAL_TAGLINE = "Tactical radar. Live alerts. Free to try on the 
 
 /** What the paid app adds on top of the free web preview. */
 export const APP_ADDS_LINE =
-  "The app adds velocity, tornado hooks, storm distance, rain-in-minutes, detailed alerts, NOAA Weather Radio, and one-tap I’m Safe / I Need Help texts. $6.99 once. No ads. No subscription.";
+  "The app adds velocity, tornado hooks, storm distance, rain-in-minutes, detailed alerts, NOAA Weather Radio, and one-tap I’m Safe / I Need Help texts. $9.99 once. No ads. No subscription.";
 
 /** Shown under Get the App until APP_DOWNLOAD_URL is set. */
 export const APP_COMING_SOON = "Coming soon to the App Store and Google Play";
