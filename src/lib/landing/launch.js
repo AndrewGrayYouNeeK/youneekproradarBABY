@@ -41,7 +41,7 @@ export const MINIMAL_TAGLINE = "Tactical radar. Live alerts. Free to try on the 
 
 /** What the paid app adds on top of the free web preview. */
 export const APP_ADDS_LINE =
-  "The app adds velocity, tornado hooks, storm distance, rain-in-minutes, detailed alerts, NOAA Weather Radio, and one-tap I’m Safe / I Need Help texts. $9.99 once. No ads. No subscription.";
+  "The app adds velocity, tornado hooks, storm distance, rain-in-minutes, detailed alerts, NOAA Weather Radio, and one-tap Help Me / I’m Sheltering texts. $9.99 once. No ads. No subscription.";
 
 /** Shown under Get the App until APP_DOWNLOAD_URL is set. */
 export const APP_COMING_SOON = "Coming soon to the App Store and Google Play";
@@ -78,7 +78,7 @@ export const DATA_SOURCES_BODY =
  */
 export const OFFLINE_HEADING = "When the signal drops";
 export const OFFLINE_BODY =
-  "Once the app has loaded, a service worker keeps the app shell and up to 180 recently viewed radar and map tiles, and it can fall back to the last successful weather and alert responses if the network fails. The last NWS alert set and the last forecast are also saved on the device and can still be shown when a refresh fails. NOAA Weather Radio shows the nearest station and frequency from a listing that can be reused from the device; the app does not play or stream the audio. I’m Safe and I Need Help open a draft in your phone’s Messages app. Nothing is sent until you tap Send.";
+  "Once the app has loaded, a service worker keeps the app shell and up to 180 recently viewed radar and map tiles, and it can fall back to the last successful weather and alert responses if the network fails. The last NWS alert set and the last forecast are also saved on the device and can still be shown when a refresh fails. NOAA Weather Radio shows the nearest station and frequency from a listing that can be reused from the device; the app does not play or stream the audio. Help Me and I’m Sheltering open a draft in your phone’s Messages app. Nothing is sent until you tap Send.";
 
 export const SCREENSHOTS_HEADING = "See the app";
 export const SCREENSHOTS = [
@@ -95,16 +95,16 @@ export const SCREENSHOTS = [
     src: "/landing/velocity.webp",
     width: 750,
     height: 1334,
-    alt: "YouNeeK™ Pro Radar™ base velocity view of the eye of Hurricane Harvey from the KCRP N0U product during the replay.",
-    caption: "Hurricane Harvey replay, base velocity around the eye",
+    alt: "YouNeeK™ Pro Radar™ base velocity view at the KTLX NEXRAD site, showing the site’s N0U product caption.",
+    caption: "Base velocity at a NEXRAD site",
   },
   {
     id: "safety",
     src: "/landing/im-safe.webp",
     width: 750,
     height: 1334,
-    alt: "Help Me and I’m Sheltering buttons under a Hurricane Warning banner on the YouNeeK™ Pro Radar™ map during the Hurricane Harvey replay.",
-    caption: "Help Me / I’m Sheltering during a hurricane warning",
+    alt: "Help Me and I’m Sheltering buttons on the YouNeeK™ Pro Radar™ live reflectivity map during active warnings.",
+    caption: "Help Me / I’m Sheltering during warnings",
   },
 ];
 
